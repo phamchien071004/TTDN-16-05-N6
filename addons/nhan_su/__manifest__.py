@@ -24,10 +24,16 @@
 
     # always loaded
     'data': [
-        'security/ir.model.access.csv',
-        'views/nhan_vien.xml',
-        'views/menu.xml',
+    'security/ir.model.access.csv',
+    'views/nhan_vien.xml',
+    'views/phong_ban.xml',
+    'views/chuc_vu.xml',
+    'views/cham_cong.xml',
+    'views/lich_su_cong_tac.xml',
+    'views/chung_chi.xml',
+    'views/menu.xml',
     ],
+
     # only loaded in demonstration mode
     'demo': [
         'demo/demo.xml',
